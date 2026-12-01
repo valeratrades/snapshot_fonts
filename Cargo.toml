@@ -16,7 +16,7 @@ bon = "3.9.0"
 clap = { version = "^4", features = ["derive"] }
 color-eyre = "^0.6.3"
 derive-new = "0.7.0"
-trading_data_core = "^0.5"
+trading_data_core = "^0.6"
 v_utils = "^2"
 
 [dev-dependencies]
