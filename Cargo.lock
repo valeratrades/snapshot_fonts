@@ -1692,7 +1692,7 @@ checksum = "8aa3a1ebad7c7d912534fac818e45203fe094907e97806786285f8f440222e5a"
 
 [[package]]
 name = "snapshot_fonts"
-version = "1.4.1"
+version = "1.5.0"
 dependencies = [
  "bon",
  "clap",
